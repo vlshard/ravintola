@@ -1,0 +1,67 @@
+body {
+  position: relative;
+}
+
+/* NAVBAR */
+.navbar-custom {
+  background-color: rgba(236, 92, 126, 0.9);
+}
+.navbar-custom .nav-link {
+  color: black;
+}
+.nav-link.active {
+  color: white !important;
+}
+
+/* hamburger */
+.custom-toggler .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 32 32' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255,0.7)' stroke-width='2' d='M4 8h24M4 16h24M4 24h24'/%3E%3C/svg%3E");
+}
+
+/* GRID-kuvat */
+.kuva {
+  width:100%;
+  height:300px;        /* sama korkeus */
+  object-fit: cover;   /* ei veny rumasti */
+  border-radius:30%;
+}
+
+/* CAROUSEL */
+#demo {
+  margin-top:70px;
+}
+
+/* Pääteksti keskelle + tumma tausta */
+.carousel-caption {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 0, 0, 0.55); /* tumma palikka */
+  padding: 25px 35px;
+  border-radius: 12px;
+  color: white;
+  font-size: 2.5rem;   /* isompi teksti */
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Karusellin kuvat saman kokoisiksi */
+.carousel-item img {
+  width: 100%;
+  height: 450px;       /* yhtenäinen korkeus */
+  object-fit: cover;
+}
+
+/* MENU-korttien kuvat saman kokoisiksi */
+.card-img-top {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+/* Lomake */
+label.muoto {
+  display:inline-block;
+  width:6em;
+  vertical-align: top;}
